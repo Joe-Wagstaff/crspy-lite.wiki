@@ -1,6 +1,6 @@
 A collection of site descriptors and variables are required for the processing of the CRNS data.
 
-Below shows the metadata inputs.
+Below shows the list of metadata variables included in the templates.
 
 
 | NAME | UNITS | DESCRIPTION | REQUIRED | 
@@ -24,5 +24,9 @@ Below shows the metadata inputs.
 | MAX_PRECIPITATION | mm | Maximum value of precipitation. Values above this are cut off | No | 
 | SM_MAX | cm3/cm3 | Maximum value of SM. Values above this are cut off| No| 
 
+**Additional Info**
 
+Unlike CRSPY, CRSPY_lite requires the N0 value, used to calibrate the data, to be a user input. If no N0 value available, try the relevent CRNS network website to retrieve one.
+
+http://www.crnslab.org/ is a great resource. It is especially useful in finding site specific cut-off rigidity (RC) if it is not already available in data.
 
