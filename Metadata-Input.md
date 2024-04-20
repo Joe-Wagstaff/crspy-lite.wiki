@@ -26,7 +26,10 @@ Below shows the list of metadata variables included in the templates.
 
 **Additional Info**
 
-Unlike CRSPY, CRSPY_lite requires the N0 value, used to calibrate the data, to be a user input. If no N0 value available, try the relevent CRNS network website to retrieve one.
+* Unlike CRSPY, CRSPY_lite requires the N0 value, used to calibrate the data, to be a user input. If no N0 value available, try the relevent CRNS network website to retrieve one.
 
-http://www.crnslab.org/ is a great resource. It is especially useful in finding site specific cut-off rigidity (RC) if it is not already available in data.
+* http://www.crnslab.org/ is a great resource. It is especially useful in finding site specific cut-off rigidity (RC) if it is not already available in data.
+
+* Note that the metadata variable 'AGBWEIGHT', used to compute the static biomass correction defined by Baatz et al. (2015), is not used in the current version of CRSPY_lite. Also note the inputs 'MAX_PRECIPITATION’, and ‘SM_MAX' are included so that the user may improve the visualisation of the figures.
+
 
