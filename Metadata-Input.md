@@ -1,4 +1,5 @@
-A collection of site descriptors and variables are required for the processing of the CRNS data
+A collection of site descriptors and variables are required for the processing of the CRNS data.
+
 Below shows the metadata inputs.
 
 
@@ -20,7 +21,7 @@ Below shows the metadata inputs.
 | BETA_COEFF | - | Store of the calculated beta coefficient (see pressure calculations) for each individual site | Yes | 
 | REFERENCE_PRESS | mb | Reference pressure calculated using elevation| Yes | 
 | RAW_DATA_FILEPATH | - | Filepath of the raw data | Yes | 
-| MAX_PRECIPITATION | cm | Maximum value of precipitation. Values above this are cut off | No | 
+| MAX_PRECIPITATION | mm | Maximum value of precipitation. Values above this are cut off | No | 
 | SM_MAX | cm3/cm3 | Maximum value of SM. Values above this are cut off| No| 
 
 
