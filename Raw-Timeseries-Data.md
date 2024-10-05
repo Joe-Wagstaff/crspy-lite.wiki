@@ -12,3 +12,5 @@ The input data must be comprised of columns of the following variables:
 | I_RH | (%) | Relative humidity inside the sensor box | No | Yes - used for QA plots |
 | BATT| Volts | Voltage of the CRNS battery | Yes | Yes |
 | RAIN | mm | Rainfall at the site. | No | Yes |
+
+Headings of the coloumns crspy-lite will look for are given by 'Name' in the table above.
