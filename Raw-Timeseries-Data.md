@@ -6,7 +6,8 @@ The input data must be comprised of columns of the following variables:
 | NAME           | UNITS          | DESCRIPTION    | REQUIRED FOR PROCESSING| REQUIRED FOR VISUALISATION|
 |--------------|--------------|--------------|--------------|--------------|
 | TIME| Datetime| Datetime of the observation. Format: "yyyy-mm-dd hh:mm:ss"| Yes | Yes |
-| PRESS | Count | Moderated neutron count for time interval | Yes | Yes |
+| MOD| Count | Moderated neutron count for time interval | Yes | Yes |
+| PRESS | mb | Pressure sensor measurement | Yes | Yes |
 | TEMP | Celsius | External Temperature at the site. This would be an external reading.| Yes | Yes |
 | E_RH | (%) | External Relative Humidity at the site. | Yes | No |
 | I_RH | (%) | Relative humidity inside the sensor box | No | Yes - used for QA plots |
