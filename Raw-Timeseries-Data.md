@@ -1,7 +1,12 @@
 # Raw Timeseries Data
 
 ### Input Data
-The input data must be comprised of columns of the following variables:
+
+Due to the variation in CRNS processesing procedure and methodology there is no standard form of input data. To avoid lengthy pre-processing, crpsy-lite assumes input data will take the form of a simple timeseries arrangment.
+
+This takes the form of a tab delimited text file comprised of the CRNS neutron count measurements as well as several meteorological variables that are required for the data processing. Users are therefore required to convert their data to this format. The table below summarises the variables required for the input data, denoting the expected column name and unit. Please note that all columns must be the same length. Any gaps in the data should be filled with 'nan' values.
+
+
 
 | NAME           | UNITS          | DESCRIPTION    | REQUIRED FOR PROCESSING| REQUIRED FOR VISUALISATION|
 |--------------|--------------|--------------|--------------|--------------|
@@ -14,4 +19,5 @@ The input data must be comprised of columns of the following variables:
 | BATT| Volts | Voltage of the CRNS battery. | Yes | Yes |
 | RAIN | mm | Rainfall at the site. | No | Yes |
 
-Headings of the coloumns crspy-lite will look for are given by 'Name' in the table above.
+Once the input data has been formed the filepath can be copied and pasted into the metadata table.
+
