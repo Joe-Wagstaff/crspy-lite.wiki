@@ -1,1 +1,1 @@
-Welcome to the CRSPY_lite wiki!
+Welcome to the crspy-lite wiki!
