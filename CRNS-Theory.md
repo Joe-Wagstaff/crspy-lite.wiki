@@ -34,7 +34,7 @@ To convert from the neutron intensity measurements taken by the CRNS (known as "
 2. [Site Calibration]() - Where samples are taken around the CRNS to adapt it to site-specific soil properties.
 3. [Final Conversion]() - Compiling the previous steps alongside other relevant parameters to form a processing equation.
 
-Considering the associated complexity of each of these steps, coupled with the hourly temporal resolution of the CRNS, computational power is needed to automate the data processing and form the soil moisture estimates. 
+Considering the associated complexity of each of these steps, coupled with the hourly temporal resolution of the CRNS, computational power is needed to automate the data processing. **Crspy-lite** therefore provides a way to facilitate this for indiviudal CRNS sites.
 
 
 
