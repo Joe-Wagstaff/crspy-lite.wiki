@@ -26,12 +26,13 @@ The CRNS was founded on the theory that **hydrogen atoms are effective at slowin
 
 <img src="https://miro.medium.com/v2/resize:fit:1155/1*ql3vwpoudDHYTuCaQN_7Vw.png" width="700"/>
 
+_An artist rendering shows particles entering the atmosphere where they spark air showers that can spread for miles. Image by NASA_
 
-To convert from the neutron intensity measurements taken by the CRNS (known as "neutron counts") there are 3 key stages: 
+To convert from the neutron intensity measurements taken by the CRNS (known as "neutron counts") to volumetric soil moisture values there are 3 key stages. These are shown below alongisde a brief summary of each step. For a more detailed understanding of each of these stages, click on the respective wiki links.
 
-1. Data **Correction**
-2. Site **Calibration**
-3. **Final Conversion**
+1. [Data Correction]() - Involves accounting for and removing unwanted sources of hydrogen in the sensor's footprint to improves its accuracy.
+2. [Site Calibration]() - Where samples are taken around the CRNS to adapt it to site-specific soil properties.
+3. [Final Conversion]() - Compiling the previous steps alongside other relevant parameters to form a processing equation.
 
 
 
