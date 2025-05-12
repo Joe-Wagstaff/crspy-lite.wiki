@@ -1,1 +1,13 @@
-Welcome to the crspy-lite wiki!
+
+Welcome to the crspy-lite wiki! Use the structure below to navigate to what you need.
+
+### CRNS Theory
+* [Overview](https://github.com/Joe-Wagstaff/crspy-lite/wiki/CRNS-Theory)
+* [Data Correction](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Data-Correction)
+* [Site Calibration](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Site-Calibration)
+* [Final Conversion](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Final-Conversion)
+
+### Using the Tool
+* [Overview](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Input-Timeseries-Data)
+* [Input Timeseries Data](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Input-Timeseries-Data) 
+* [Metadata Input](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Metadata-Input) 
