@@ -1,4 +1,4 @@
-# Calibration
+## Calibration
 
 Another core stage of the data processing is to **calibrate the signal** of the CRNS. This is necessary for the sensor to adapt to **site-specific soil properties**, which have a pertinent impact on the neutron counts. Without it, significant biases would occur, giving a poor representation of the dynamics of the soil wetness state at a given site.
 
