@@ -21,9 +21,9 @@
         "intensity_correction_method": "mcjannet"
     },
     "metadata": {
-        "country": "IRE",
+        "country": "UK",
         "sitenum": "1",
-        "sitename": "Tullamore",
+        "sitename": "My_Site",
         "install_date": null,
         "latitude": "53.2734",
         "longitude": "352.5113",
