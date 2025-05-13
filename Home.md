@@ -8,6 +8,6 @@ Welcome to the crspy-lite wiki! Use the structure below to navigate to what you 
 * [Final Conversion](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Final-Conversion)
 
 ### Using crspy-lite
-* [Overview](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Input-Timeseries-Data)
+* [Overview](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Using-crspy%E2%80%90lite)
 * [Input Timeseries Data](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Input-Timeseries-Data) 
 * [Metadata Input](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Metadata-Input) 
