@@ -24,6 +24,10 @@ To run **crspy-lite** (and process CRNS data more broadly) a collection of **sit
 | FIELD_CAPACITY | cm3/cm3 | The amount of soil moisture or water content held in the soil after excess water has drained away | No - optional visualisation parameter| 
 | WILTING_POINT | cm3/cm3 | The amount of water that is held so tightly by the soil matrix that roots cannot absorb it and plants will wilt | No - optional visualisation parameter| 
 
+**Additional Info**
+
+* http://www.crnslab.org/ is a great resource and can help to find/calculate missing variables.
+
 ## Input Time Series Data
 
 During the first time you run **crspy-lite** you will also be prompted to input time series data, known as "raw data". Crspy-lite can accomodate `.txt` and `.csv` files by reading a filepath, as well as data from online sources by reading a URL. Therefore you must **either** provide a filepath or a URL of your input data. You can also input a filepath of calibration data, if you wish to use crspy-lite to calibrate your site. The table below summarises the three inputs:
@@ -82,12 +86,5 @@ but can be changed to the [Hawdon et al., (2014)](https://doi.org/10.1002/2013WR
 
 ### 
 
-
-
-**Additional Info**
-
-* http://www.crnslab.org/ is a great resource. It is especially useful in finding site specific cut-off rigidity (RC) if it is not already available in data.
-
-* Note that the metadata variable 'AGBWEIGHT', used to compute the static biomass correction defined by Baatz et al. (2015), is not used in the current version of CRSPY_lite. Also note the inputs 'MAX_PRECIPITATION’, and ‘SM_MAX' are included so that the user may improve the visualisation of the figures.
 
 
