@@ -68,7 +68,7 @@ but can be changed to the [Köhli et al., (2021)](https://doi.org/10.3389/frwa.2
 "sm_calc_method": "kohli",
 ```
 
-**2. Incoming Intensity Correction Factor:** : defaulted to the [(McJannet and Desilets, 2023)](https://doi.org/10.1029/2022WR033889) approach:
+**2. Incoming Intensity Correction Factor:** : defaulted to the [McJannet and Desilets, (2023)](https://doi.org/10.1029/2022WR033889) approach:
 
 ```bash
 "intensity_correction_method": "mcjannet",
