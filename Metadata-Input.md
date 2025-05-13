@@ -1,6 +1,6 @@
 ## Metadata 
 
-To run **crspy-lite** (and process CRNS data more broadly) a collection of **site descriptors and variables** are required. In crspy-lite these are requested to be **inputted by the user when the tool is first run**. After this they are coverted to and stored in a `config.json` file, which can be found in `"\your-folder\inputs\config.json"`. Note that **not** all variables are required. For example some can be calculated within crspy-lite or are included to define limits for different variables: such as rainfall. Please use the table below to view what these variables are, what they do and if they are required:
+To run **crspy-lite** (and process CRNS data more broadly) a collection of **site descriptors and variables** are required. In crspy-lite these are requested to be **inputted by the user when the tool is first run**. After this they are coverted to and stored in a `config.json` file, which can be found in `"\your-folder\inputs\config.json"`. Note that **not** all variables are required. For example some can be calculated within crspy-lite or are included to define limits for different variables: such as rainfall. Please use the table below to view what these variables are, what they do and if they are required; and/or click [here](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Config-File-Example) for a full example of the `config.json` file.
 
 | NAME | UNITS | DESCRIPTION | REQUIRED | 
 |------|-------|-------------|----------|
@@ -49,7 +49,7 @@ The `config.json` file is effectively the base of operations in crspy-lite. It s
 If you want to change your input data or calibration data, simply open the `config.json` file, and locate the relevent filepath (it will be located under the `"filepaths"` section). Then edit and save the file to apply the changes. Next time you run crspy-lite you'll have soil moisture data and figures for another site! See below for an example:
 
 ```bash
-"raw_data_filepath": "C:\\Users\\YourName\\Documents\\your-folder\\raw_data_DATETIME.txt",
+"raw_data_filepath": "C:\\Users\\YourName\\Documents\\your-folder\\raw_data.txt",
 "raw_data_url": null,
 "calib_data_filepath": "C:\\Users\\YourName\\Documents\\your-folder\\calibration_data.csv",
 ```
