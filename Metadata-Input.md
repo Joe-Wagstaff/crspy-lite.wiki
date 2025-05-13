@@ -88,9 +88,9 @@ but can be changed to the [Hawdon et al., (2014)](https://doi.org/10.1002/2013WR
 
 The `config.json` file can also be used to **improve the quality of the figures** produced by crspy-lite. This is by:
 
-1. **Imposing limits** to remove extreme values in the data (that have not already been removed by crspy-lite's internal quality control checks)
+1. **Imposing limits** to remove extreme values in the data (that have not already been removed by crspy-lite's internal quality control checks).
 
-2. Enabling a **comparison to relevant varibales**. E.g. Field capacity and wilting point of a site so you can observe whem soil moisture is too great or too low for optimum plant growth and crop yield.
+2. Enabling a **comparison to relevant variables**. E.g. The field capacity and wilting point of a site so you can observe when soil moisture is too great or too low for optimum plant growth and crop yield.
 
 Open, edit and save the `config.json` file in the same manner as before; modifying the variables as exemplified below:
 
