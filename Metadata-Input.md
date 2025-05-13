@@ -1,6 +1,8 @@
 ## Metadata 
 
-To run **crspy-lite** (and process CRNS data more broadly) a collection of **site descriptors and variables** are required. In crspy-lite these are requested to be **inputted by the user when the tool is first run**. After this they are coverted to and stored in a `config.json` file, which can be found in `"\your-folder\inputs\config.json"`. Note that **not** all variables are required. For example some can be calculated within crspy-lite or are included to define limits for different variables: such as rainfall. Please use the table below to view what these variables are, what they do and if they are required; and/or click [here](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Config-File-Example) for a full example of the `config.json` file.
+To run **crspy-lite** (and process CRNS data more broadly) a collection of **site descriptors and variables** are required. In crspy-lite these are requested to be **inputted by the user when the tool is first run**. After this they are coverted to and stored in a `config.json` file, which can be found in `"\your-folder\inputs\config.json"`. Note that **not** all variables are required. For example some can be calculated within crspy-lite or are included to define limits for different variables: such as rainfall. 
+
+Please use the table below to view what these variables are, what they do and if they are required; and/or click [here](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Config-File-Example) for a full example of the `config.json` file.
 
 | NAME | UNITS | DESCRIPTION | REQUIRED | 
 |------|-------|-------------|----------|
