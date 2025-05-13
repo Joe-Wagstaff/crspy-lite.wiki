@@ -20,7 +20,7 @@ As CRNS estimate soil mositure and snowpack at a sub-kilometre scale they are id
 * **Crop Yield** forecasting
 * **Fertilizer & nutrient** control
 
-## Neutrons-to-soil moisture
+## From neutrons-to-soil moisture
 
 The CRNS was founded on the theory that **hydrogen atoms are effective at slowing down epithermal-fast neutrons** due to their small size and mass. Originating from cosmic rays, these epithermal-fast neutrons have a strong dependency on hydrogen compared to other types of neutrons, whose behaviour is affected more by other elements. With hydrogen present in water molecules, an **inverse relationship between epithermal-fast neutrons and soil moisture** was found. The opportunity to build an instrument sensitive to epithermal-fast neutron intensity was then created, leading to the development of the CRNS.
 
@@ -34,7 +34,7 @@ To convert from the neutron intensity measurements taken by the CRNS (known as "
 2. [Site Calibration]() - Where samples are taken around the CRNS to adapt it to site-specific soil properties.
 3. [Final Conversion]() - Compiling the previous steps alongside other relevant parameters to form a processing equation.
 
-Considering the associated complexity of each of these steps, coupled with the hourly temporal resolution of the CRNS, computational power is needed to automate the data processing. **Crspy-lite** therefore provides a way to facilitate this for indiviudal CRNS sites.
+Considering the associated complexity of each of these steps, coupled with the hourly temporal resolution of the CRNS, computational power is needed to automate the data processing. **Data processing tools** are therefore an important component of CRNS and are a **key governer of the technologies ease of use and accessibility**. Crspy-lite aims to capitalise on these potential benefits, providing the community with a Python tool that doesn't require theoretical or computing expertise to use.
 
 
 
