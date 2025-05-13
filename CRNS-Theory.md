@@ -30,9 +30,9 @@ _An artist rendering shows particles entering the atmosphere where they spark ai
 
 To convert from the neutron intensity measurements taken by the CRNS (known as "neutron counts") to volumetric soil moisture values there are 3 key stages. These are shown below alongisde a brief summary of each step. For a more detailed understanding of each of these stages, click on the respective wiki links.
 
-1. [Data Correction]() - Involves accounting for and removing unwanted sources of hydrogen in the sensor's footprint to improves its accuracy.
-2. [Site Calibration]() - Where samples are taken around the CRNS to adapt it to site-specific soil properties.
-3. [Final Conversion]() - Compiling the previous steps alongside other relevant parameters to form a processing equation.
+1. [Data Correction](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Data-Correction) - Involves accounting for and removing unwanted sources of hydrogen in the sensor's footprint to improves its accuracy.
+2. [Site Calibration](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Site-Calibration) - Where samples are taken around the CRNS to adapt it to site-specific soil properties.
+3. [Final Conversion](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Final-Conversion) - Compiling the previous steps alongside other relevant parameters to form a processing equation.
 
 Considering the associated complexity of each of these steps, coupled with the hourly temporal resolution of the CRNS, computational power is needed to automate the data processing. **Data processing tools** are therefore an important component of CRNS and are a **key governer of the technologies ease of use and accessibility**. Crspy-lite aims to capitalise on these potential benefits, providing the community with a Python tool that doesn't require theoretical or computing expertise to use.
 
