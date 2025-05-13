@@ -36,6 +36,54 @@ During the first time you run **crspy-lite** you will also be prompted to input 
 
 Click on the links for further details on the required format of the [Input Timeseries Data](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Input-Timeseries-Data) of the [Calibration Data](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Input-Calibration-Data).
 
+## Modifying the config file
+
+The `config.json` file is effectively the base of operations in crspy-lite. It stores all the **site metadata**, general **processing parameters** and **filepaths**. There is no user expectation to modify it, however for more experienced users or users looking to understand more about the processing, the `config.json` file provides a quick and useful way to achieve these aims. Below is a brief guide on how you can modify it:
+
+### Filepaths
+
+If you want to change your input data or calibration data, simply open the `config.json` file, and locate the relevent filepath (it will be located under the `"filepaths"` section). Then edit and save the file to apply the changes. Next time you run crspy-lite you'll have soil moisture data and figures for another site! See below for an example:
+
+```bash
+"raw_data_filepath": "C:\\Users\\YourName\\Documents\\your-folder\\raw_data_DATETIME.txt",
+"raw_data_url": null,
+"calib_data_filepath": "C:\\Users\\YourName\\Documents\\your-folder\\calibration_data.csv",
+```
+
+Note that any **empty** parameter or variable in the `config.json` file is listed as `"null"`!
+
+### Processing Methods
+
+With CRNS being an evolving discipline, new data processing methodologies are frequently researched and developed. Crspy-lite has been developed to easily accomodate new developments that can be toggled by the user, so that the tool can be kept up-to-date and relevent to the community. Two new methods are currently included in crspy-lite. These can be changed by opening the `config.json` file, accessing the `"general"` section, and modifying the parameters as shown below:
+
+**1. Soil moisture processing equation:** : defaulted to the [Desilets et al., (2010)](https://doi.org/10.1029/2009WR008726) approach:
+
+```bash
+"sm_calc_method": "desilets",
+```
+
+but can be changed to the [Köhli et al., (2021)](https://doi.org/10.3389/frwa.2020.544847) approach:
+
+```bash
+"sm_calc_method": "kohli",
+```
+
+**2. Incoming Intensity Correction Factor:** : defaulted to the [(McJannet and Desilets, 2023)](https://doi.org/10.1029/2022WR033889) approach:
+
+```bash
+"intensity_correction_method": "mcjannet",
+```
+
+but can be changed to the [Hawdon et al., (2014)](https://doi.org/10.1002/2013WR015138) approach:
+
+```bash
+"intensity_correction_method": "hawdon",
+```
+
+### 
+
+
+
 **Additional Info**
 
 * http://www.crnslab.org/ is a great resource. It is especially useful in finding site specific cut-off rigidity (RC) if it is not already available in data.
