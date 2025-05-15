@@ -1,6 +1,6 @@
 To run crspy-lite, you need **timeseries data** of your sensors "counting rate". You also need timeseries data of several meteorological variables for the processing, in order to form correction factors, calibrate the sensor and perform quality control. See below for guidance on the **formating** of this input data:
 
-## Required Data
+## Required Columns
 
 The table below summarises the **required variables** that comprise the input data, denoting the expected column name and unit. Please note that all columns must be the same length. Any gaps in the data should be filled with 'nan' values.
 
