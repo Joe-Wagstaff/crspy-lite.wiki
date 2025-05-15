@@ -1,6 +1,6 @@
 To run crspy-lite, you need **timeseries data** of your sensors "counting rate". You also need timeseries data of several meteorological variables for the processing, in order to form correction factors, calibrate the sensor and perform quality control. See below for guidance on the **formating** of this input data:
 
-## Formatting
+## Required Data
 
 The table below summarises the **required variables** that comprise the input data, denoting the expected column name and unit. Please note that all columns must be the same length. Any gaps in the data should be filled with 'nan' values.
 
@@ -15,9 +15,27 @@ The table below summarises the **required variables** that comprise the input da
 | BATT| Volts | Voltage of the CRNS battery. |
 | RAIN | mm | Rainfall at the site. |
 
-Once the input data has been formed the filepath can be copied and pasted into the metadata table.
+## Automatic formatting
 
+Crspy-lite will automatically format your input data in several ways. This includes:
 
-This takes the form of a tab delimited text file comprised of the CRNS neutron count measurements as well as several meteorological variables that are required for the data processing. Users are therefore required to convert their data to this format. The table below summarises the variables required for the input data, denoting the expected column name and unit.
+* Detecting the **delimiter** of your input data and reading it correspondingly.
+* **Resampling** your input data to an hourly temporal resolution.
+* Fixing the dataframe to values "on the hour" (e.g. 10:00 instead of 10:13).
+* **Flip** the dataframe if the dates are the wrong way around.
+* **Remove whitespace** in columns and **drop any empty ones** (e.g. columns with only NaN values in them).
 
+## Structuring the input data
+
+Crspy-lite is dependent on the user to structure their input data correctly and upload it via either a **filepath** or a **url** to the `config.json` file. Check the table below for a formatting checklist:
+
+| Filepath| URL |
+|--------------|--------------|
+| Included **all required** columns | Included **all required** columns | 
+| Correct **column names** | Correct **column names** | 
+| File is `.txt` or `.csv` with a **consistent delimiter** | **Consistent delimiter** (tab or comma recommended) | 
+| Ensure the filepath sting is correctly formatted | Ensure the link is **publically accessible** (no authentication required) |
+| | Ensure the link **points directly to the file** of the data |
+
+For clarification of these **formatting requirements** click on the links for examples of input timeseries data via a [filepath]() and a [URL]() respectively. You can also see the example of the [config file](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Config-File-Example) to check how the structure of the filepath string.
 
