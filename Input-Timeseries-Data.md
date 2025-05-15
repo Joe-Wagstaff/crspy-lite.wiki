@@ -27,7 +27,7 @@ Crspy-lite will automatically format your input data in several ways. This inclu
 
 ## Structuring the input data
 
-Crspy-lite is dependent on the user to structure their input data correctly and upload it via either a **filepath** or a **url** to the `config.json` file. Check the table below for a formatting checklist:
+Crspy-lite is dependent on the user to structure their input data correctly and upload it via either a **filepath** or a **url** to the `config.json` file. See the table below for a checklist of formatting requirements:
 
 | Filepath| URL |
 |--------------|--------------|
