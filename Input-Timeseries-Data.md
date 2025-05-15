@@ -23,7 +23,7 @@ Crspy-lite will automatically format your input data in several ways. This inclu
 * **Resampling** your input data to an hourly temporal resolution.
 * Fixing the dataframe to values "on the hour" (e.g. 10:00 instead of 10:13).
 * **Flipping** the dataframe if the dates are the wrong way around.
-* **Removing whitespace** in columns and **drop any empty ones** (e.g. columns with only NaN values in them).
+* **Removing whitespace** in the columns and **dropping any empty ones** (e.g. columns with only NaN values in them).
 
 ## Structuring the input data
 
