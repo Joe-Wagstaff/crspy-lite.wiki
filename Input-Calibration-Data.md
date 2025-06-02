@@ -13,3 +13,12 @@ The table below summarises the required variables that comprise the calibration 
 | DIST| Meters| Distance from the CRNS to each sample. |
 | DEPTH_AVG| Centimeters| The depth of the soil sample for each layer. This should be taken as the mid point of the layer. |
 | SWV| (%)| The volumetric soil moisture of the sample. Should be given as a decimal (i.e. 0.3).|
+
+## Structuring the calibration data
+
+Crspy-lite is dependent on the user to structure their calibration data correctly and upload it via a **filepath** to the `config.json` file. Your calibration data MUST therefore have:
+
+* Included **all required** columns
+* The correct **column names** (no whitespace)
+* Be a  `.csv` file.
+* Ensure the filepath string is correctly formatted
