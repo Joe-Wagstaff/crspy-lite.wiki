@@ -34,8 +34,12 @@ Crspy-lite is dependent on the user to structure their input data correctly and 
 | Included **all required** columns | Included **all required** columns | 
 | Correct **column names** | Correct **column names** | 
 | File is `.txt` or `.csv` with a **consistent delimiter** | **Consistent delimiter** (tab or comma recommended) | 
-| Ensure the filepath sting is correctly formatted | Ensure the link is **publically accessible** (no authentication required) |
+| Ensure the filepath string is correctly formatted | Ensure the link is **publically accessible** (no authentication required) |
 | | Ensure the link **points directly to the file** of the data |
 
-For clarification of these **formatting requirements** click on the links for examples of input timeseries data via a [filepath]() and a [URL]() respectively. You can also see the example of the [config file](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Config-File-Example) to check how the structure of the filepath string.
+For clarification of these **formatting requirements** see the links below:
+
+* Filepath (not currently available)
+* URL (not currently available)
+* [Config file](https://github.com/Joe-Wagstaff/crspy-lite/wiki/Config-File-Example) (Can be used to check how the structure of the filepath string).
 
