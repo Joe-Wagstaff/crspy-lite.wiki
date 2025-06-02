@@ -56,7 +56,7 @@ If you want to change your input data or calibration data, simply open the `conf
 "calib_data_filepath": "C:\\Users\\YourName\\Documents\\your-folder\\calibration_data.csv",
 ```
 
-Note that any **empty** parameter or variable in the `config.json` file is listed as `"null"`!
+Note that any **empty** parameter or variable in the `config.json` file is listed as "`null`"!
 
 ### Processing Methods
 
