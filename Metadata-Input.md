@@ -22,7 +22,7 @@ Please use the table below to view what these variables are, what they do and if
 | REFERENCE_PRESS | mb | Reference pressure | Yes | 
 | N0 | - | Theoetical neutron count for absolute dry soil conditions| No - but must otherwise supply a calibration dataset so crspy-lite can calculate this | 
 | PRECIP_MAX | mm | Maximum value of hourly precipitation. Values above this are removed | No - optional limit| 
-| SM_MAX | cm3/cm3 | Maximum value of hourly soil moisture. Values above this are removed | No - optional limit| 
+| SM_MAX | cm3/cm3 | Maximum value of hourly soil moisture (i.e. porosity). Values above this are removed | No - optional limit| 
 | FIELD_CAPACITY | cm3/cm3 | The amount of soil moisture or water content held in the soil after excess water has drained away | No - optional visualisation parameter| 
 | WILTING_POINT | cm3/cm3 | The amount of water that is held so tightly by the soil matrix that roots cannot absorb it and plants will wilt | No - optional visualisation parameter| 
 
